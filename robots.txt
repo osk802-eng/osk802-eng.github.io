@@ -1,0 +1,22 @@
+User-agent: *
+Allow: /
+
+# 네이버 서치어드바이저
+User-agent: Yeti
+Allow: /
+
+# AI 검색·생성형 답변 크롤러 (GEO/AEO)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://osk802-eng.github.io/sitemap.xml
